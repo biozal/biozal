@@ -1,6 +1,11 @@
 {
   "devto": [
     {
+      "published": "2026-12-19",
+      "title": "I've used C# since 1.0. I finally threw a Firebolt with it.",
+      "url": "https://dev.to/biozal/ive-used-c-since-10-i-finally-threw-a-firebolt-with-it-2h2m"
+    },
+    {
       "published": "2026-08-17",
       "title": "Running Android VMs on ARM: Rebuilding the Minisforum MS-R1 Kernel for Cuttlefish",
       "url": "https://dev.to/biozal/running-android-vms-on-arm-rebuilding-the-minisforum-ms-r1-kernel-for-cuttlefish-52a1"
@@ -9,11 +14,6 @@
       "published": "2026-06-08",
       "title": "Migrating a Real App to Swift 6: Data Races, a Dependency I Had to Evict, and the Compiler That Wouldn't Let Me Lie",
       "url": "https://dev.to/biozal/migrating-a-real-app-to-swift-6-data-races-a-dependency-i-had-to-evict-and-the-compiler-that-15cm"
-    },
-    {
-      "published": "2026-04-17",
-      "title": "Porting a SwiftUI App to Avalonia: How does Cross-Platform .NET hold up",
-      "url": "https://dev.to/biozal/porting-a-swiftui-app-to-avalonia-how-does-cross-platform-net-hold-up-4ol0"
     }
   ],
   "repo:biozal/cartyx-app": {

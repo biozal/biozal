@@ -37,12 +37,12 @@
 </p>
 
 <p align="center">
-<a href="https://dev.to/biozal/running-android-vms-on-arm-rebuilding-the-minisforum-ms-r1-kernel-for-cuttlefish-52a1"><img src="assets/generated/scroll-devto-1-053592a7ef.svg" alt="Running Android VMs on ARM: Rebuilding the Minisforum MS-R1 Kernel for Cuttlefish" width="49%"></a>
-<a href="https://dev.to/biozal/migrating-a-real-app-to-swift-6-data-races-a-dependency-i-had-to-evict-and-the-compiler-that-15cm"><img src="assets/generated/scroll-devto-2-eed1abcd8e.svg" alt="Migrating a Real App to Swift 6: Data Races, a Dependency I Had to Evict, and the Compiler That Wouldn't Let Me Lie" width="49%"></a>
+<a href="https://dev.to/biozal/ive-used-c-since-10-i-finally-threw-a-firebolt-with-it-2h2m"><img src="assets/generated/scroll-devto-1-0802c61975.svg" alt="I've used C# since 1.0. I finally threw a Firebolt with it." width="49%"></a>
+<a href="https://dev.to/biozal/running-android-vms-on-arm-rebuilding-the-minisforum-ms-r1-kernel-for-cuttlefish-52a1"><img src="assets/generated/scroll-devto-2-053592a7ef.svg" alt="Running Android VMs on ARM: Rebuilding the Minisforum MS-R1 Kernel for Cuttlefish" width="49%"></a>
 </p>
 
 <p align="center">
-<a href="https://dev.to/biozal/porting-a-swiftui-app-to-avalonia-how-does-cross-platform-net-hold-up-4ol0"><img src="assets/generated/scroll-devto-3-99b7ec467a.svg" alt="Porting a SwiftUI App to Avalonia: How does Cross-Platform .NET hold up" width="49%"></a>
+<a href="https://dev.to/biozal/migrating-a-real-app-to-swift-6-data-races-a-dependency-i-had-to-evict-and-the-compiler-that-15cm"><img src="assets/generated/scroll-devto-3-eed1abcd8e.svg" alt="Migrating a Real App to Swift 6: Data Races, a Dependency I Had to Evict, and the Compiler That Wouldn't Let Me Lie" width="49%"></a>
 <a href="https://www.youtube.com/watch?v=jD7ipe60VY0"><img src="assets/generated/scroll-youtube-1-cf24f2766e.svg" alt="MacOS 26 Installation and testing XCode Coding SwiftUI with Ditto" width="49%"></a>
 </p>
 
